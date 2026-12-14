@@ -10,7 +10,7 @@
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 </p>
 
-> **Before you start:** Web Scraper API is currently available to existing customers only — the documentation now lists it as *Web Scraper API (Classic)*. This tool is kept for customers who already use it. If you are new to Oxylabs, start with [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=Oxylabs-Web-Scraper-API-Scheduler&groupid=877) and the [Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=Oxylabs-Web-Scraper-API-Scheduler&groupid=877) instead.
+> **Before you start:** Web Scraper API is currently available to existing customers only — the documentation now lists it as *Web Scraper API (Classic)*. This tool is kept for customers who already use it. If you are new to Oxylabs, start with [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=oxylabs-web-scraper-api-scheduler&groupid=877) and the [Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=oxylabs-web-scraper-api-scheduler&groupid=877) instead.
 
 - [What does the Scheduler do?](#what-does-the-scheduler-do)
 - [Requirements](#requirements)
@@ -26,7 +26,7 @@
 
 ## What does the Scheduler do?
 
-This is a command-line tool for running [Web Scraper API](https://developers.oxylabs.io/products/web-scraper-api?utm_source=github&utm_medium=referral&utm_content=Oxylabs-Web-Scraper-API-Scheduler&groupid=877) jobs on a repeating schedule.
+This is a command-line tool for running [Web Scraper API](https://developers.oxylabs.io/products/web-scraper-api?utm_source=github&utm_medium=referral&utm_content=oxylabs-web-scraper-api-scheduler&groupid=877) jobs on a repeating schedule.
 You give it a list of URLs and a payload describing the request; it registers the jobs, collects the
 results, and writes them where you tell it to — a local directory, or cloud storage such as AWS S3,
 Google Cloud Storage or Alibaba Cloud OSS.
@@ -171,7 +171,7 @@ When saving your scraping results in cloud storage, you can also define dynamic 
 - **Results where you already work:** local disk or S3-compatible cloud storage, with templated file names.
 - **Built for scale:** the same infrastructure behind millions of daily requests, with a 195+ country proxy pool underneath.
 - **Output you can use:** Markdown, HTML, structured JSON or a screenshot, chosen per request.
-- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=Oxylabs-Web-Scraper-API-Scheduler&groupid=877).
+- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=oxylabs-web-scraper-api-scheduler&groupid=877).
 - **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
 
 To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
@@ -188,7 +188,7 @@ The payload can be generated in the Web Scraper API Playground and saved to
 
 Locally in a directory that already exists, or in cloud storage — AWS S3, Google Cloud Storage,
 Alibaba Cloud OSS and other S3-compatible destinations. Bucket permissions are covered in the
-[cloud storage documentation](https://developers.oxylabs.io/products/web-scraper-api/features/result-processing-and-storage/cloud-storage?utm_source=github&utm_medium=referral&utm_content=Oxylabs-Web-Scraper-API-Scheduler&groupid=877).
+[cloud storage documentation](https://developers.oxylabs.io/products/web-scraper-api/features/result-processing-and-storage/cloud-storage?utm_source=github&utm_medium=referral&utm_content=oxylabs-web-scraper-api-scheduler&groupid=877).
 
 ### How do I stop a schedule?
 
@@ -204,16 +204,16 @@ be given as `2032-12-21 12:34:45`.
 
 Yes. File name templating lets you place `{{source}}`, `{{query}}`, `{{job_id}}` and `{{extension}}`
 directly in the cloud path — see
-[result processing and storage](https://developers.oxylabs.io/products/web-scraper-api/features/result-processing-and-storage?utm_source=github&utm_medium=referral&utm_content=Oxylabs-Web-Scraper-API-Scheduler&groupid=877).
+[result processing and storage](https://developers.oxylabs.io/products/web-scraper-api/features/result-processing-and-storage?utm_source=github&utm_medium=referral&utm_content=oxylabs-web-scraper-api-scheduler&groupid=877).
 
 ## Learn more
 
-- [Web Scraper API documentation](https://developers.oxylabs.io/products/web-scraper-api?utm_source=github&utm_medium=referral&utm_content=Oxylabs-Web-Scraper-API-Scheduler&groupid=877)
-- [Result processing and storage](https://developers.oxylabs.io/products/web-scraper-api/features/result-processing-and-storage?utm_source=github&utm_medium=referral&utm_content=Oxylabs-Web-Scraper-API-Scheduler&groupid=877)
-- [Web Scraper API pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=Oxylabs-Web-Scraper-API-Scheduler&groupid=877)
+- [Web Scraper API documentation](https://developers.oxylabs.io/products/web-scraper-api?utm_source=github&utm_medium=referral&utm_content=oxylabs-web-scraper-api-scheduler&groupid=877)
+- [Result processing and storage](https://developers.oxylabs.io/products/web-scraper-api/features/result-processing-and-storage?utm_source=github&utm_medium=referral&utm_content=oxylabs-web-scraper-api-scheduler&groupid=877)
+- [Web Scraper API pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=oxylabs-web-scraper-api-scheduler&groupid=877)
 
 Related repositories: [Python SDK](https://github.com/oxylabs/oxylabs-sdk-python), [Go SDK](https://github.com/oxylabs/oxylabs-sdk-go), [Quick Start Guide](https://github.com/oxylabs/quick-start-guide)
 
 ## Contacts
 
-If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=Oxylabs-Web-Scraper-API-Scheduler&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=oxylabs-web-scraper-api-scheduler&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
